@@ -20,6 +20,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 | 8 | Searching & Hashing | Sequential, binary, interpolation search; hash tables | [view](https://github.com/mogulekici/mogulekici.github.io/tree/main/labs/lab08-searching-hashing) |
 | 9 | Sorting | Selection, insertion, merge and quick sort | [view](https://github.com/mogulekici/mogulekici.github.io/tree/main/labs/lab09-sorting) |
 
+>I built searching & hashing algorithms, also worked on sorting and selection.
 
 ---
 
