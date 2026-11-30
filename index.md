@@ -1,5 +1,5 @@
 ---
-title: YOUR NAME
+title: MEHMET OĞUL EKİCİ
 ---
 
 # Hi, I'm Mehmet Oğul EKİCİ 👋
@@ -45,4 +45,4 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 ## 💡 My favorite lab
 
-*Write 2–3 sentences: which lab did you like most, what was hard, and what did you learn?*
+*My favorite lab was Lab-8 (Searching & Hashing), where I learned about search algorithms.*
